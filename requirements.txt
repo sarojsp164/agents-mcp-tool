@@ -1,0 +1,22 @@
+# AI / Agent frameworks  — triggers LLM Validate + Categorise
+crewai==0.130.0
+crewai-tools==0.47.1
+openai==1.82.1
+anthropic==0.53.0
+groq==0.28.0
+langchain==0.3.25
+langchain-openai==0.3.18
+
+# MCP SDK  — triggers MCP Detection
+mcp==1.9.4
+fastmcp==2.5.2
+
+# Web framework  — FastAPI endpoints
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.11.5
+httpx==0.28.1
+python-multipart==0.0.20
+
+# Utilities
+python-dotenv==1.1.0
